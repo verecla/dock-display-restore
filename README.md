@@ -2,7 +2,7 @@
 
 A hardware-aware monitor layout restoration utility for GNOME Wayland. It matches monitor vendor/product/serial tuples instead of saved connector names, waits for stable enumeration, and uses Mutter's session D-Bus interface to verify and temporarily restore a selected layout. No root privileges or firmware changes.
 
-**Public preview: 1.1.0-beta.1.** Derived from the workstation-tested 1.0.0 release. Generalized profile selection and variable monitor counts are unit-tested but not yet validated on live hardware. Do not replace a working installation merely to try this preview.
+**Public preview: 1.1.0-beta.1.** Derived from the workstation-tested 1.0.0 release. Generalized profile selection and variable monitor counts are unit-tested. Profile discovery, export, identity matching, connector remapping and Mutter verification have passed live testing on the original four-display workstation. Automatic restoration with this generalized release and other hardware configurations remain unverified. Do not replace a working installation merely to try this preview.
 
 ## Requirements
 
