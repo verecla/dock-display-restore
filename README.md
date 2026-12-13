@@ -6,7 +6,7 @@ A hardware-aware monitor layout restoration utility for GNOME Wayland. It matche
 
 ## Requirements
 
-Linux, GNOME Wayland, Python 3.9+ with PyGObject (Gio/GLib), Bash, systemd-cat, Linux pidfd support (kernel 5.3+), a writable user configuration directory and Mutter's DisplayConfig interface. Tested original environment: Nobara, Mutter 50.6, Lenovo 40B1 Thunderbolt dock, four active displays. Other environments are unverified. KDE, X11, mirrored/flipped layouts, disabled connected displays, ambiguous identities and non-logical layout mode are unsupported.
+Linux, GNOME Wayland, Python 3.10+ with PyGObject (Gio/GLib), Bash, systemd-cat, Linux pidfd support (kernel 5.3+), a writable user configuration directory and Mutter's DisplayConfig interface. Tested original environment: Nobara, Mutter 50.6, Lenovo 40B1 Thunderbolt dock, four active displays. Other environments are unverified. KDE, X11, mirrored/flipped layouts, disabled connected displays, ambiguous identities and non-logical layout mode are unsupported.
 
 On Fedora/Nobara, PyGObject is typically provided by `python3-gobject`; on Debian/Ubuntu by `python3-gi`. Use your distribution's system Python. Run all utility commands as your normal user in the graphical session.
 
